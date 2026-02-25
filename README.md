@@ -295,38 +295,12 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ---
 
-##  Auteurs
+##  Auteur
 
-- **Votre Nom** - *Développeur principal* - [GitHub](https://github.com/votre-username)
-
----
-
-##  Contact
-
-Pour toute question ou suggestion :
-- Email : votre.email@example.com
-- GitHub Issues : [Issues](https://github.com/votre-username/SystemeSupervision/issues)
+- **AYADI Nour El Houda** - *Ingénieure en Data Science et IA* - [GitHub](https://github.com/Nour-ad)
 
 ---
 
-##  Remerciements
-
-- Java Documentation
-- Communauté Stack Overflow
-- [JFreeChart](http://www.jfree.org/jfreechart/) pour les graphiques
-
----
-
-##  Roadmap
-
-- [ ] Support de métriques additionnelles (température, réseau)
-- [ ] Base de données pour persistance
-- [ ] Notifications email/SMS
-- [ ] Interface web (REST API)
-- [ ] Docker pour déploiement
-- [ ] Dashboard Grafana
-
----
 
 ** Si ce projet vous a aidé, n'hésitez pas à lui donner une étoile !**
 ```
@@ -339,7 +313,7 @@ Pour toute question ou suggestion :
 ```
 MIT License
 
-Copyright (c) 2025 Votre Nom
+Copyright (c) 2025 AYADI Nour El Houda
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
