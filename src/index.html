@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schéma Flux Simplifié - Slide 9</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            max-width: 1000px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .flow-container {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        /* Flux principal */
+        .main-flow {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0;
+        }
+
+        .flow-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            padding: 20px 30px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+            min-width: 300px;
+        }
+
+        .arrow-down {
+            font-size: 40px;
+            color: #667eea;
+            margin: 10px 0;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+
+        .protocol-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 5px;
+        }
+
+        .udp-badge {
+            background: #4facfe;
+            color: white;
+        }
+
+        .tcp-badge {
+            background: #f5576c;
+            color: white;
+        }
+
+        .rmi-badge {
+            background: #11998e;
+            color: white;
+        }
+
+        /* Flux alternatif */
+        .alternative-flow {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0;
+            position: relative;
+            padding-top: 150px;
+        }
+
+        .condition-box {
+            background: #ffd700;
+            border-radius: 15px;
+            padding: 15px 25px;
+            color: #333;
+            font-size: 16px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+            margin-bottom: 15px;
+        }
+
+        .alert-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            padding: 20px 30px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(245, 87, 108, 0.4);
+            min-width: 250px;
+        }
+
+        .arrow-right {
+            position: absolute;
+            top: 220px;
+            left: -40px;
+            font-size: 35px;
+            color: #ffd700;
+            animation: slideRight 2s infinite;
+        }
+
+        @keyframes slideRight {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(10px); }
+        }
+
+        .storage-label {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">📊 Flux des Données</div>
+
+        <div class="flow-container">
+            <!-- Flux principal -->
+            <div class="main-flow">
+                <div class="flow-box">
+                    Agent collecte
+                </div>
+
+                <div class="arrow-down">↓</div>
+
+                <div class="flow-box">
+                    DonneesAgent créé
+                </div>
+
+                <div class="arrow-down">
+                    <span class="protocol-badge udp-badge">UDP</span>
+                </div>
+
+                <div class="flow-box">
+                    Serveur stocke dans Map
+                </div>
+
+                <div class="arrow-down">↓</div>
+
+                <div class="flow-box">
+                    HistoriqueAgent mis à jour
+                    <div class="storage-label">(100 points max)</div>
+                </div>
+
+                <div class="arrow-down">
+                    <span class="protocol-badge rmi-badge">RMI</span>
+                </div>
+
+                <div class="flow-box">
+                    Interface lit → Affichage
+                </div>
+            </div>
+
+            <!-- Flux alternatif (alertes) -->
+            <div class="alternative-flow">
+                <div class="arrow-right">→</div>
+                
+                <div class="condition-box">
+                    Si seuil dépassé
+                </div>
+
+                <div class="arrow-down">↓</div>
+
+                <div class="alert-box">
+                    Alerte créée
+                </div>
+
+                <div class="arrow-down">
+                    <span class="protocol-badge tcp-badge">TCP</span>
+                </div>
+
+                <div class="alert-box">
+                    List alertes
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
